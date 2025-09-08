@@ -1,0 +1,31 @@
+"Question Text","Option A","Option B","Option C","Option D","Correct Answer (0-3)","Explanation","Points"
+"What is the capital of France?","London","Berlin","Paris","Madrid","2","Paris is the capital and largest city of France.","1"
+"Which programming language is known for 'write once, run anywhere'?","Python","Java","C++","JavaScript","1","Java's bytecode can run on any platform with a JVM.","1"
+"What does HTML stand for?","Hypertext Markup Language","High Tech Modern Language","Home Tool Markup Language","Hyperlink and Text Markup Language","0","HTML stands for Hypertext Markup Language, used for creating web pages.","1"
+"Which planet is known as the Red Planet?","Venus","Mars","Jupiter","Saturn","1","Mars is called the Red Planet due to its reddish appearance from iron oxide on its surface.","1"
+"What is the result of 2 + 2 × 3?","8","10","12","14","0","Following order of operations (PEMDAS), multiplication comes before addition: 2 + (2 × 3) = 2 + 6 = 8.","2"
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+

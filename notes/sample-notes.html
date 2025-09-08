@@ -1,0 +1,241 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sample Mathematics Notes</title>
+    <style>
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            line-height: 1.6;
+            color: #333;
+            max-width: 800px;
+            margin: 0 auto;
+            padding: 20px;
+        }
+        h1 {
+            color: #2563eb;
+            border-bottom: 3px solid #2563eb;
+            padding-bottom: 10px;
+        }
+        h2 {
+            color: #1e40af;
+            margin-top: 30px;
+        }
+        .formula {
+            background-color: #f8fafc;
+            border: 1px solid #e2e8f0;
+            border-radius: 8px;
+            padding: 20px;
+            margin: 20px 0;
+            text-align: center;
+            font-family: 'Courier New', monospace;
+            font-size: 18px;
+        }
+        .svg-container {
+            text-align: center;
+            margin: 20px 0;
+            padding: 20px;
+            background-color: #fef3c7;
+            border-radius: 8px;
+        }
+        .note-box {
+            background-color: #dbeafe;
+            border-left: 4px solid #2563eb;
+            padding: 15px;
+            margin: 20px 0;
+            border-radius: 4px;
+        }
+        .example {
+            background-color: #f0f9ff;
+            border: 1px solid #bae6fd;
+            border-radius: 8px;
+            padding: 20px;
+            margin: 20px 0;
+        }
+        .example h4 {
+            color: #0369a1;
+            margin-top: 0;
+        }
+    </style>
+</head>
+<body>
+    <h1>📐 Advanced Mathematics Notes</h1>
+    
+    <div class="note-box">
+        <strong>Note:</strong> These notes cover advanced mathematical concepts including calculus, linear algebra, and complex analysis.
+    </div>
+
+    <h2>1. Calculus Fundamentals</h2>
+    
+    <p>Calculus is the mathematical study of continuous change. It has two major branches:</p>
+    <ul>
+        <li><strong>Differential Calculus:</strong> Studies rates of change and slopes of curves</li>
+        <li><strong>Integral Calculus:</strong> Studies accumulation of quantities and areas under curves</li>
+    </ul>
+
+    <h3>1.1 The Derivative</h3>
+    
+    <p>The derivative of a function represents the rate of change at any given point:</p>
+    
+    <div class="formula">
+        f'(x) = lim(h→0) [f(x+h) - f(x)] / h
+    </div>
+
+    <div class="svg-container">
+        <svg width="400" height="200" viewBox="0 0 400 200">
+            <defs>
+                <linearGradient id="grad1" x1="0%" y1="0%" x2="100%" y2="0%">
+                    <stop offset="0%" style="stop-color:#2563eb;stop-opacity:1" />
+                    <stop offset="100%" style="stop-color:#1e40af;stop-opacity:1" />
+                </linearGradient>
+            </defs>
+            <rect x="0" y="0" width="400" height="200" fill="#f8fafc" stroke="#e2e8f0" stroke-width="2"/>
+            <line x1="0" y1="100" x2="400" y2="100" stroke="#94a3b8" stroke-width="1" stroke-dasharray="5,5"/>
+            <line x1="200" y1="0" x2="200" y2="200" stroke="#94a3b8" stroke-width="1" stroke-dasharray="5,5"/>
+            <path d="M 50 150 Q 100 100 150 80 T 250 60 T 350 40" fill="none" stroke="url(#grad1)" stroke-width="3"/>
+            <circle cx="150" cy="80" r="4" fill="#2563eb"/>
+            <circle cx="250" cy="60" r="4" fill="#2563eb"/>
+            <text x="160" y="75" font-family="Arial" font-size="12" fill="#1e40af">f(x)</text>
+            <text x="260" y="55" font-family="Arial" font-size="12" fill="#1e40af">f'(x)</text>
+        </svg>
+        <p><em>Graph showing function f(x) and its derivative f'(x)</em></p>
+    </div>
+
+    <h3>1.2 Integration</h3>
+    
+    <p>Integration is the reverse process of differentiation:</p>
+    
+    <div class="formula">
+        ∫ f(x) dx = F(x) + C
+    </div>
+
+    <p>Where F(x) is the antiderivative of f(x) and C is the constant of integration.</p>
+
+    <div class="example">
+        <h4>Example: Basic Integration</h4>
+        <p>Find the integral of f(x) = 2x + 3:</p>
+        <div class="formula">
+            ∫ (2x + 3) dx = x² + 3x + C
+        </div>
+        <p><strong>Verification:</strong> Differentiating x² + 3x + C gives us 2x + 3 ✓</p>
+    </div>
+
+    <h2>2. Linear Algebra</h2>
+    
+    <p>Linear algebra deals with vectors, vector spaces, linear transformations, and systems of linear equations.</p>
+
+    <h3>2.1 Matrix Operations</h3>
+    
+    <p>A matrix is a rectangular array of numbers arranged in rows and columns:</p>
+    
+    <div class="formula">
+        A = [a₁₁  a₁₂]  B = [b₁₁  b₁₂]
+            [a₂₁  a₂₂]      [b₂₁  b₂₂]
+    </div>
+
+    <h3>2.2 Eigenvalues and Eigenvectors</h3>
+    
+    <p>For a square matrix A, if there exists a non-zero vector v and a scalar λ such that:</p>
+    
+    <div class="formula">
+        Av = λv
+    </div>
+    
+    <p>Then λ is called an eigenvalue and v is called an eigenvector.</p>
+
+    <div class="svg-container">
+        <svg width="300" height="200" viewBox="0 0 300 200">
+            <rect x="0" y="0" width="300" height="200" fill="#fef3c7" stroke="#f59e0b" stroke-width="2"/>
+            <line x1="0" y1="100" x2="300" y2="100" stroke="#f59e0b" stroke-width="1"/>
+            <line x1="150" y1="0" x2="150" y2="200" stroke="#f59e0b" stroke-width="1"/>
+            <circle cx="150" cy="100" r="50" fill="none" stroke="#f59e0b" stroke-width="2"/>
+            <line x1="150" y1="100" x2="200" y2="100" stroke="#dc2626" stroke-width="3" marker-end="url(#arrowhead)"/>
+            <defs>
+                <marker id="arrowhead" markerWidth="10" markerHeight="7" refX="9" refY="3.5" orient="auto">
+                    <polygon points="0 0, 10 3.5, 0 7" fill="#dc2626"/>
+                </marker>
+            </defs>
+            <text x="200" y="110" font-family="Arial" font-size="12" fill="#dc2626">Eigenvector</text>
+        </svg>
+        <p><em>Visualization of eigenvalues and eigenvectors</em></em></p>
+    </div>
+
+    <h2>3. Complex Analysis</h2>
+    
+    <p>Complex analysis studies functions of complex variables, which have applications in many areas of mathematics and physics.</p>
+
+    <h3>3.1 Complex Numbers</h3>
+    
+    <p>A complex number is of the form z = a + bi, where a and b are real numbers and i is the imaginary unit (i² = -1).</p>
+
+    <div class="formula">
+        z = a + bi = r(cos θ + i sin θ) = re^(iθ)
+    </div>
+
+    <p>Where r = √(a² + b²) is the magnitude and θ = arctan(b/a) is the argument.</p>
+
+    <div class="example">
+        <h4>Example: Complex Number Operations</h4>
+        <p>Let z₁ = 3 + 4i and z₂ = 1 - 2i</p>
+        <p><strong>Addition:</strong> z₁ + z₂ = (3 + 1) + (4 - 2)i = 4 + 2i</p>
+        <p><strong>Multiplication:</strong> z₁ × z₂ = (3 + 4i)(1 - 2i) = 3 - 6i + 4i - 8i² = 11 - 2i</p>
+    </div>
+
+    <h2>4. Applications in Real Life</h2>
+    
+    <p>These mathematical concepts have numerous applications:</p>
+    
+    <ul>
+        <li><strong>Physics:</strong> Motion, forces, quantum mechanics</li>
+        <li><strong>Engineering:</strong> Circuit analysis, structural design</li>
+        <li><strong>Economics:</strong> Optimization, modeling</li>
+        <li><strong>Computer Science:</strong> Algorithms, machine learning</li>
+        <li><strong>Biology:</strong> Population dynamics, genetics</li>
+    </ul>
+
+    <div class="note-box">
+        <strong>Key Takeaway:</strong> Mathematics is not just abstract theory—it's a powerful tool for understanding and modeling the world around us.
+    </div>
+
+    <h2>5. Practice Problems</h2>
+    
+    <div class="example">
+        <h4>Problem 1: Derivative</h4>
+        <p>Find the derivative of f(x) = x³ - 2x² + 5x - 1</p>
+        <details>
+            <summary>Click to see solution</summary>
+            <p>f'(x) = 3x² - 4x + 5</p>
+        </details>
+    </div>
+
+    <div class="example">
+        <h4>Problem 2: Integration</h4>
+        <p>Find ∫ (3x² + 2x) dx</p>
+        <details>
+            <summary>Click to see solution</summary>
+            <p>∫ (3x² + 2x) dx = x³ + x² + C</p>
+        </details>
+    </div>
+
+    <div class="example">
+        <h4>Problem 3: Complex Numbers</h4>
+        <p>Find the magnitude of z = 5 + 12i</p>
+        <details>
+            <summary>Click to see solution</summary>
+            <p>|z| = √(5² + 12²) = √(25 + 144) = √169 = 13</p>
+        </details>
+    </div>
+
+    <hr style="margin: 40px 0; border: none; border-top: 2px solid #e5e7eb;">
+
+    <div style="text-align: center; color: #6b7280; font-size: 14px;">
+        <p><strong>Notes created:</strong> September 4, 2025</p>
+        <p><strong>Subject:</strong> Advanced Mathematics</p>
+        <p><strong>Author:</strong> Mathematics Department</p>
+    </div>
+</body>
+</html>
+
+
+
